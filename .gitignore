@@ -1,0 +1,8 @@
+node_modules/
+*.log
+cookies.json
+hashes.json
+details.json
+base_data.json
+search_params.json
+*.csv

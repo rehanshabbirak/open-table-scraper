@@ -1,0 +1,16 @@
+{
+  "name": "opentable-scraper",
+  "version": "1.0.0",
+  "description": "OpenTable scraping utilities",
+  "private": true,
+  "scripts": {
+    "refresh-cookies": "node src/main.js cookies",
+    "start": "node src/main.js details",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0",
+    "puppeteer-extra": "^3.3.4",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
